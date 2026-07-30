@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="128" fill="#09090b"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#18181b" stroke="#27272a" stroke-width="8"/>
+  <defs>
+    <linearGradient id="pwa-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="sparkle-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Video Frame Circle -->
+  <circle cx="256" cy="256" r="180" fill="url(#pwa-grad)" opacity="0.15"/>
+  <circle cx="256" cy="256" r="140" fill="#09090b" stroke="#2563eb" stroke-width="6"/>
+  
+  <!-- Play & Sparkle Symbol -->
+  <path d="M220 180 L330 256 L220 332 Z" fill="url(#pwa-grad)"/>
+  
+  <!-- Sparkles Star -->
+  <path d="M340 160 C340 180 350 190 370 190 C350 190 340 200 340 220 C340 200 330 190 310 190 C330 190 340 180 340 160 Z" fill="url(#sparkle-grad)"/>
+  <path d="M170 320 C170 332 176 338 188 338 C176 338 170 344 170 356 C170 344 164 338 152 338 C164 338 170 332 170 320 Z" fill="url(#sparkle-grad)"/>
+</svg>
